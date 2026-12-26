@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found | Back to You</title>
+    <meta name="description" content="Back to You — Global Lost and Found Management System to report found belongings, search lost items, submit claims, and safely reunite owners with their items.">
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <nav aria-label="Main Navigation">
+        <a href="/" class="nav-brand">
+            <span class="logo">🔄 Back to You</span>
+            <span class="logo-badge">Global</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/items">Search Items</a>
+            <a href="/items/report">Report Found</a>
+
+            
+                <a href="/login" class="btn btn-secondary btn-sm">Login</a>
+                <a href="/register" class="btn btn-primary btn-sm">Sign Up</a>
+            
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Flash Messages -->
+        <div id="flashContainer">
+            
+                
+            
+        </div>
+
+        
+<div style="max-width: 600px; margin: 4rem auto; text-align: center; background: white; padding: 3rem 2rem; border-radius: 20px; box-shadow: var(--shadow-elevated);">
+    <div style="font-size: 3.5rem; margin-bottom: 0.5rem;">🔍</div>
+    <h1 style="color: #667eea; font-size: 2.2rem; margin-bottom: 0.5rem;">404 — Page Not Found</h1>
+    <p style="color: #64748b; font-size: 1rem; margin-bottom: 2rem;">
+        The item, claim, or view you are looking for does not exist or may have been archived.
+    </p>
+    <a href="/items" class="btn btn-primary">Search Lost Items</a>
+</div>
+
+    </main>
+
+    <!-- Global Item Detail Modal (Replaces mock popup) -->
+    <div id="itemModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Application Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/items">Search Items</a>
+                <a href="/items/report">Report Found</a>
+                <a href="/about">About &amp; Team</a>
+                <a href="/terms">Terms &amp; Disclaimer</a>
+                <a href="/privacy">Privacy Policy</a>
+            </div>
+            <p class="footer-disclaimer">
+                Back to You facilitates community coordination to return lost belongings. We do not guarantee ownership validity, condition, or authenticity of reported items. Always meet in safe, public locations.
+            </p>
+            <p class="footer-copy">
+                © Back to You | Global Lost &amp; Found Management System
+            </p>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="/static/js/app.js"></script>
+    
+</body>
+</html>

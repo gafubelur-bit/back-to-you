@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Back to You</title>
+    <meta name="description" content="Back to You — Global Lost and Found Management System to report found belongings, search lost items, submit claims, and safely reunite owners with their items.">
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <nav aria-label="Main Navigation">
+        <a href="/" class="nav-brand">
+            <span class="logo">🔄 Back to You</span>
+            <span class="logo-badge">Global</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/items">Search Items</a>
+            <a href="/items/report">Report Found</a>
+
+            
+                <a href="/login" class="btn btn-secondary btn-sm">Login</a>
+                <a href="/register" class="btn btn-primary btn-sm">Sign Up</a>
+            
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Flash Messages -->
+        <div id="flashContainer">
+            
+                
+            
+        </div>
+
+        
+<div style="max-width: 850px; margin: 2rem auto;">
+    <div style="background: white; border-radius: 20px; padding: 3rem 2.5rem; box-shadow: var(--shadow-elevated);">
+        <h1 style="color: #667eea; font-size: 2.2rem; margin-bottom: 1.5rem;">Privacy Policy</h1>
+
+        <section style="margin-bottom: 1.8rem;">
+            <h3 style="color: #1e293b; margin-bottom: 0.6rem;">1. Protection of Private Verification Details</h3>
+            <p style="color: #475569; font-size: 0.95rem; line-height: 1.7;">
+                When you report a found item, the private verification details (such as serial numbers, secret scratches, or internal wallet contents) are stored securely in our database and are <strong>never</strong> displayed in public searches, public item cards, or search engine indices. They are accessible exclusively to the reporting finder and authorized reviewers.
+            </p>
+        </section>
+
+        <section style="margin-bottom: 1.8rem;">
+            <h3 style="color: #1e293b; margin-bottom: 0.6rem;">2. Contact Information Confidentiality</h3>
+            <p style="color: #475569; font-size: 0.95rem; line-height: 1.7;">
+                Your email address and phone number are never made public by default. Back to You provides built-in safe in-app messaging so you can coordinate verification and returns without disclosing personal phone numbers or home addresses.
+            </p>
+        </section>
+
+        <section style="margin-bottom: 1.8rem;">
+            <h3 style="color: #1e293b; margin-bottom: 0.6rem;">3. Password Security &amp; Data Integrity</h3>
+            <p style="color: #475569; font-size: 0.95rem; line-height: 1.7;">
+                All user passwords are encrypted using state-of-the-art cryptographic hashing (scrypt) with salted keys before persistence. Plaintext passwords are never recorded in database tables, system caches, or server application logs.
+            </p>
+        </section>
+    </div>
+</div>
+
+    </main>
+
+    <!-- Global Item Detail Modal (Replaces mock popup) -->
+    <div id="itemModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Application Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/items">Search Items</a>
+                <a href="/items/report">Report Found</a>
+                <a href="/about">About &amp; Team</a>
+                <a href="/terms">Terms &amp; Disclaimer</a>
+                <a href="/privacy">Privacy Policy</a>
+            </div>
+            <p class="footer-disclaimer">
+                Back to You facilitates community coordination to return lost belongings. We do not guarantee ownership validity, condition, or authenticity of reported items. Always meet in safe, public locations.
+            </p>
+            <p class="footer-copy">
+                © Back to You | Global Lost &amp; Found Management System
+            </p>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="/static/js/app.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account — Back to You</title>
+    <meta name="description" content="Back to You — Global Lost and Found Management System to report found belongings, search lost items, submit claims, and safely reunite owners with their items.">
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <nav aria-label="Main Navigation">
+        <a href="/" class="nav-brand">
+            <span class="logo">🔄 Back to You</span>
+            <span class="logo-badge">Global</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/items">Search Items</a>
+            <a href="/items/report">Report Found</a>
+
+            
+                <a href="/login" class="btn btn-secondary btn-sm">Login</a>
+                <a href="/register" class="btn btn-primary btn-sm">Sign Up</a>
+            
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Flash Messages -->
+        <div id="flashContainer">
+            
+                
+            
+        </div>
+
+        
+<div class="auth-container">
+    <h2>Create Account</h2>
+    <p class="subtitle">Join Back to You to report found items, track claims, and reunite belongings with owners worldwide.</p>
+
+    <form method="POST" action="/register">
+        <input type="hidden" name="csrf_token" value="ImQ5N2VjZjEzY2I0MTRiZGRmMWIwMjE0NTQ5MmEwYTZkZGRmYTA1MjEi.ay9I1A.AafBvoIJ3kI0koMYmf42_VDioDU">
+
+        <div class="form-group">
+            <label for="full_name">Full Name</label>
+            <input class="form-control" id="regName" maxlength="100" minlength="2" name="full_name" placeholder="Enter your full name" required type="text" value="">
+            
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input class="form-control" id="regEmail" maxlength="120" name="email" placeholder="Enter your email address" required type="text" value="">
+            
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input class="form-control" id="regPhone" maxlength="25" minlength="7" name="phone" placeholder="Enter your phone number (optional)" type="text" value="">
+            <small>Kept private by default. Never exposed in public search results.</small>
+            
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input class="form-control" id="regPassword" maxlength="128" minlength="6" name="password" placeholder="Create a secure password (min 6 chars)" required type="password" value="">
+            
+        </div>
+
+        <div class="form-group">
+            <label for="confirm_password">Confirm Password</label>
+            <input class="form-control" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required type="password" value="">
+            
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" style="padding: 0.85rem; font-size: 1rem;">
+            Sign Up
+        </button>
+
+        <p style="text-align: center; margin-top: 1.5rem; color: #64748b; font-size: 0.95rem;">
+            Already have an account? 
+            <a href="/login" style="color: #667eea; font-weight: 600; text-decoration: none;">Login</a>
+        </p>
+    </form>
+</div>
+
+    </main>
+
+    <!-- Global Item Detail Modal (Replaces mock popup) -->
+    <div id="itemModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Application Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/items">Search Items</a>
+                <a href="/items/report">Report Found</a>
+                <a href="/about">About &amp; Team</a>
+                <a href="/terms">Terms &amp; Disclaimer</a>
+                <a href="/privacy">Privacy Policy</a>
+            </div>
+            <p class="footer-disclaimer">
+                Back to You facilitates community coordination to return lost belongings. We do not guarantee ownership validity, condition, or authenticity of reported items. Always meet in safe, public locations.
+            </p>
+            <p class="footer-copy">
+                © Back to You | Global Lost &amp; Found Management System
+            </p>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="/static/js/app.js"></script>
+    
+</body>
+</html>
