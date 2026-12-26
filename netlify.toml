@@ -13,18 +13,18 @@
 
 [[redirects]]
   from = "/items/report"
-  to = "/items/report/"
-  status = 301
+  to = "/items/report/index.html"
+  status = 200
   force = true
 
 [[redirects]]
   from = "/items"
-  to = "/search/"
-  status = 301
+  to = "/search/index.html"
+  status = 200
   force = true
 
 [[redirects]]
   from = "/search"
-  to = "/search/"
-  status = 301
+  to = "/search/index.html"
+  status = 200
   force = true
