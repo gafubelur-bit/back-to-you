@@ -294,6 +294,12 @@ python -m pytest tests -v
 
 ---
 
+## 🌐 Netlify Static Preview
+
+The Netlify deployment exports the Flask-rendered public pages as static files. Search filters run in the browser against the exported sample items. Reports submitted from the static preview are saved only in that visitor's browser and are not shared with other visitors; a hosted Flask backend and persistent database are required for public submissions and account workflows.
+
+---
+
 ## 🗄️ Database Schema & Architecture
 
 The database schema is fully normalized and follows relational integrity principles:

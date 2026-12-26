@@ -7,6 +7,7 @@
     <meta name="description" content="Back to You — Global Lost and Found Management System to report found belongings, search lost items, submit claims, and safely reunite owners with their items.">
     <link rel="stylesheet" href="/static/css/style.css">
     
+    <meta name="static-preview" content="true">
 </head>
 <body>
     <!-- Sticky Navigation Bar -->
@@ -47,7 +48,7 @@
     <p class="subtitle">Log in to manage your found items, check ownership claims, and communicate safely.</p>
 
     <form method="POST" action="/login">
-        <input type="hidden" name="csrf_token" value="ImQ5N2VjZjEzY2I0MTRiZGRmMWIwMjE0NTQ5MmEwYTZkZGRmYTA1MjEi.ay9I1A.AafBvoIJ3kI0koMYmf42_VDioDU">
+        
 
         <div class="form-group">
             <label for="email">Email</label>
@@ -110,5 +111,6 @@
     <!-- App JavaScript -->
     <script src="/static/js/app.js"></script>
     
+    <script src="/static/js/static-preview.js"></script>
 </body>
 </html>

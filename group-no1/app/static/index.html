@@ -7,6 +7,7 @@
     <meta name="description" content="Back to You — Global Lost and Found Management System to report found belongings, search lost items, submit claims, and safely reunite owners with their items.">
     <link rel="stylesheet" href="/static/css/style.css">
     
+    <meta name="static-preview" content="true">
 </head>
 <body>
     <!-- Sticky Navigation Bar -->
@@ -116,7 +117,7 @@
     
         <div class="results-grid">
             
-                <div class="item-card" onclick="openItemModal(9)" tabindex="0" role="button" aria-label="View details for red bull car">
+                <div class="item-card" data-static-item-id="9" tabindex="0" role="button" aria-label="View details for red bull car">
                     <div class="item-card-image-wrap">
                         <img src="/uploads/24de1ba88c3745f9af8d997c3aab2692_9.jpg" alt="red bull car" loading="lazy">
                         <span class="item-status-overlay badge-status-active">
@@ -139,7 +140,7 @@
                     </div>
                 </div>
             
-                <div class="item-card" onclick="openItemModal(8)" tabindex="0" role="button" aria-label="View details for samsung a36">
+                <div class="item-card" data-static-item-id="8" tabindex="0" role="button" aria-label="View details for samsung a36">
                     <div class="item-card-image-wrap">
                         <img src="/uploads/c74eac2fe5a44192b7304f259735ca1b_8.jpg" alt="samsung a36" loading="lazy">
                         <span class="item-status-overlay badge-status-active">
@@ -162,7 +163,7 @@
                     </div>
                 </div>
             
-                <div class="item-card" onclick="openItemModal(5)" tabindex="0" role="button" aria-label="View details for Black North Face Backpack">
+                <div class="item-card" data-static-item-id="5" tabindex="0" role="button" aria-label="View details for Black North Face Backpack">
                     <div class="item-card-image-wrap">
                         <img src="/static/images/placeholder.svg" alt="Black North Face Backpack" loading="lazy">
                         <span class="item-status-overlay badge-status-active">
@@ -185,7 +186,7 @@
                     </div>
                 </div>
             
-                <div class="item-card" onclick="openItemModal(1)" tabindex="0" role="button" aria-label="View details for Black Leather Wallet">
+                <div class="item-card" data-static-item-id="1" tabindex="0" role="button" aria-label="View details for Black Leather Wallet">
                     <div class="item-card-image-wrap">
                         <img src="/static/images/placeholder.svg" alt="Black Leather Wallet" loading="lazy">
                         <span class="item-status-overlay badge-status-active">
@@ -208,7 +209,7 @@
                     </div>
                 </div>
             
-                <div class="item-card" onclick="openItemModal(3)" tabindex="0" role="button" aria-label="View details for House Keys with Red Carabiner">
+                <div class="item-card" data-static-item-id="3" tabindex="0" role="button" aria-label="View details for House Keys with Red Carabiner">
                     <div class="item-card-image-wrap">
                         <img src="/static/images/placeholder.svg" alt="House Keys with Red Carabiner" loading="lazy">
                         <span class="item-status-overlay badge-status-active">
@@ -231,7 +232,7 @@
                     </div>
                 </div>
             
-                <div class="item-card" onclick="openItemModal(4)" tabindex="0" role="button" aria-label="View details for Blue Passport and Travel Wallet">
+                <div class="item-card" data-static-item-id="4" tabindex="0" role="button" aria-label="View details for Blue Passport and Travel Wallet">
                     <div class="item-card-image-wrap">
                         <img src="/static/images/placeholder.svg" alt="Blue Passport and Travel Wallet" loading="lazy">
                         <span class="item-status-overlay badge-status-active">
@@ -320,5 +321,6 @@
     <!-- App JavaScript -->
     <script src="/static/js/app.js"></script>
     
+    <script src="/static/js/static-preview.js"></script>
 </body>
 </html>

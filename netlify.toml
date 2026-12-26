@@ -1,5 +1,5 @@
 [build]
-  command = "pip install -r requirements.txt"
+  command = "pip install -r requirements.txt && python group-no1/seed.py && python build_static_site.py"
   publish = "group-no1/app/static"
 
 [build.environment]
@@ -10,3 +10,21 @@
   from = "/static/*"
   to = "/:splat"
   status = 200
+
+[[redirects]]
+  from = "/items/report"
+  to = "/items/report/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/items"
+  to = "/search/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/search"
+  to = "/search/"
+  status = 301
+  force = true

@@ -70,7 +70,8 @@
     <!-- Results Meta -->
     <div class="results-meta">
         <div>
-            Showing <strong>{{ results_count }}</strong> {% if results_count == 1 %}item{% else %}items{% endif %}
+            Showing <strong data-static-result-count>{{ results_count }}</strong>
+            <span data-static-result-label>{% if results_count == 1 %}item{% else %}items{% endif %}</span>
             {% if query %} matching "<em>{{ query }}</em>"{% endif %}
             {% if selected_category %} in <strong>{{ selected_category.title() }}</strong>{% endif %}
         </div>

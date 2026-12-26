@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Lost Items — Back to You</title>
+    <meta name="description" content="Back to You — Global Lost and Found Management System to report found belongings, search lost items, submit claims, and safely reunite owners with their items.">
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+    <meta name="static-preview" content="true">
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <nav aria-label="Main Navigation">
+        <a href="/" class="nav-brand">
+            <span class="logo">🔄 Back to You</span>
+            <span class="logo-badge">Global</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/items">Search Items</a>
+            <a href="/items/report">Report Found</a>
+
+            
+                <a href="/login" class="btn btn-secondary btn-sm">Login</a>
+                <a href="/register" class="btn btn-primary btn-sm">Sign Up</a>
+            
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Flash Messages -->
+        <div id="flashContainer">
+            
+                
+            
+        </div>
+
+        
+<div style="max-width: 1000px; margin: 1rem auto 2rem;">
+    <div style="text-align: center; color: white; margin-bottom: 2rem;">
+        <h1 style="font-size: 2.4rem; font-weight: 700; margin-bottom: 0.5rem;">Search Lost Belongings</h1>
+        <p style="font-size: 1.1rem; opacity: 0.9;">Filter by keyword, location, category, or status to locate reported belongings.</p>
+    </div>
+
+    <!-- Search Box with Comprehensive Real Database Filters -->
+    <div class="search-box">
+        <form action="/items" method="GET" id="searchFilterForm">
+            <div class="search-grid">
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="searchQuery">Keyword</label>
+                    <input type="text" id="searchQuery" name="q" value="" 
+                           placeholder="What did you lose? (e.g. wallet, phone)" class="form-control">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="searchLocation">Location</label>
+                    <input type="text" id="searchLocation" name="location" value="" 
+                           placeholder="City, area, or transit" class="form-control">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="searchCategory">Category</label>
+                    <select id="searchCategory" name="category" class="form-control">
+                        
+                            <option value="" selected>
+                                All Categories
+                            </option>
+                        
+                            <option value="electronics" >
+                                Electronics
+                            </option>
+                        
+                            <option value="documents" >
+                                Documents
+                            </option>
+                        
+                            <option value="accessories" >
+                                Accessories
+                            </option>
+                        
+                            <option value="bags" >
+                                Bags
+                            </option>
+                        
+                            <option value="jewelry" >
+                                Jewelry
+                            </option>
+                        
+                            <option value="other" >
+                                Other
+                            </option>
+                        
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="searchStatus">Status</label>
+                    <select id="searchStatus" name="status" class="form-control">
+                        
+                            <option value="" selected>
+                                All Statuses
+                            </option>
+                        
+                            <option value="active" >
+                                Active
+                            </option>
+                        
+                            <option value="pending_claim" >
+                                Pending Claim
+                            </option>
+                        
+                            <option value="claimed" >
+                                Claimed
+                            </option>
+                        
+                            <option value="returned" >
+                                Returned
+                            </option>
+                        
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="searchSort">Sort By</label>
+                    <select id="searchSort" name="sort" class="form-control">
+                        <option value="newest" selected>Newest First</option>
+                        <option value="oldest" >Oldest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="search-actions" style="margin-top: 1.5rem;">
+                <button type="submit" class="btn btn-primary" style="min-width: 160px;">
+                    Apply Filters
+                </button>
+                <a href="/items" class="btn btn-secondary">
+                    Clear Filters
+                </a>
+            </div>
+        </form>
+    </div>
+
+    <!-- Results Meta -->
+    <div class="results-meta">
+        <div>
+            Showing <strong data-static-result-count>9</strong>
+            <span data-static-result-label>items</span>
+            
+            
+        </div>
+        <div>
+            <a href="/items/report" class="btn btn-primary btn-sm">
+                + Report a Found Item
+            </a>
+        </div>
+    </div>
+
+    <!-- Results Grid -->
+    
+        <div class="results-grid" id="searchResultsGrid">
+            
+                <div class="item-card" data-static-item-id="9" tabindex="0" role="button" aria-label="View details for red bull car">
+                    <div class="item-card-image-wrap">
+                        <img src="/uploads/24de1ba88c3745f9af8d997c3aab2692_9.jpg" alt="red bull car" loading="lazy">
+                        <span class="item-status-overlay badge-status-active">
+                            Active
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>red bull car</h3>
+                        <div class="meta-line">
+                            <span>📍</span> hassan
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 20, 2026
+                        </div>
+                        <p class="desc-preview">a RB22 red bull f1 car</p>
+                        <div class="badge-row">
+                            <span class="badge">other</span>
+                            <span class="badge badge-finder">Found by Jane Smith (Finder)</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="8" tabindex="0" role="button" aria-label="View details for samsung a36">
+                    <div class="item-card-image-wrap">
+                        <img src="/uploads/c74eac2fe5a44192b7304f259735ca1b_8.jpg" alt="samsung a36" loading="lazy">
+                        <span class="item-status-overlay badge-status-active">
+                            Active
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>samsung a36</h3>
+                        <div class="meta-line">
+                            <span>📍</span> belur
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 08, 2026
+                        </div>
+                        <p class="desc-preview">white phone</p>
+                        <div class="badge-row">
+                            <span class="badge">electronics</span>
+                            <span class="badge badge-finder">Found by abdul gafur</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="5" tabindex="0" role="button" aria-label="View details for Black North Face Backpack">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="Black North Face Backpack" loading="lazy">
+                        <span class="item-status-overlay badge-status-active">
+                            Active
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>Black North Face Backpack</h3>
+                        <div class="meta-line">
+                            <span>📍</span> University Campus Hall B, Boston, MA
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 06, 2026
+                        </div>
+                        <p class="desc-preview">Black Borealis backpack left in the quiet study room of University Hall.</p>
+                        <div class="badge-row">
+                            <span class="badge">bags</span>
+                            <span class="badge badge-finder">Found by Jane Smith (Finder)</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="1" tabindex="0" role="button" aria-label="View details for Black Leather Wallet">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="Black Leather Wallet" loading="lazy">
+                        <span class="item-status-overlay badge-status-active">
+                            Active
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>Black Leather Wallet</h3>
+                        <div class="meta-line">
+                            <span>📍</span> Central Park, New York, NY
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 05, 2026
+                        </div>
+                        <p class="desc-preview">Black bi-fold leather wallet found near Central Park fountain bench. Good condition.</p>
+                        <div class="badge-row">
+                            <span class="badge">accessories</span>
+                            <span class="badge badge-finder">Found by Jane Smith (Finder)</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="2" tabindex="0" role="button" aria-label="View details for iPhone 13 Pro">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="iPhone 13 Pro" loading="lazy">
+                        <span class="item-status-overlay badge-status-claimed">
+                            Claimed
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>iPhone 13 Pro</h3>
+                        <div class="meta-line">
+                            <span>📍</span> Grand Central Terminal, New York, NY
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 04, 2026
+                        </div>
+                        <p class="desc-preview">Sierra Blue iPhone 13 Pro with clear bumper case and small crack on screen protector.</p>
+                        <div class="badge-row">
+                            <span class="badge">electronics</span>
+                            <span class="badge badge-finder">Found by Jane Smith (Finder)</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="3" tabindex="0" role="button" aria-label="View details for House Keys with Red Carabiner">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="House Keys with Red Carabiner" loading="lazy">
+                        <span class="item-status-overlay badge-status-active">
+                            Active
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>House Keys with Red Carabiner</h3>
+                        <div class="meta-line">
+                            <span>📍</span> Chicago Public Library, Chicago, IL
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 03, 2026
+                        </div>
+                        <p class="desc-preview">Set of four silver keys with a red aluminum carabiner and miniature brass bicycle keychain.</p>
+                        <div class="badge-row">
+                            <span class="badge">accessories</span>
+                            <span class="badge badge-finder">Found by Demo Member</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="4" tabindex="0" role="button" aria-label="View details for Blue Passport and Travel Wallet">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="Blue Passport and Travel Wallet" loading="lazy">
+                        <span class="item-status-overlay badge-status-active">
+                            Active
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>Blue Passport and Travel Wallet</h3>
+                        <div class="meta-line">
+                            <span>📍</span> O&#39;Hare Airport Terminal 2, Chicago, IL
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 02, 2026
+                        </div>
+                        <p class="desc-preview">Navy passport holder containing international travel paperwork, found near security line.</p>
+                        <div class="badge-row">
+                            <span class="badge">documents</span>
+                            <span class="badge badge-finder">Found by Demo Member</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="6" tabindex="0" role="button" aria-label="View details for Silver Chain Necklace with Pendant">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="Silver Chain Necklace with Pendant" loading="lazy">
+                        <span class="item-status-overlay badge-status-claimed">
+                            Claimed
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>Silver Chain Necklace with Pendant</h3>
+                        <div class="meta-line">
+                            <span>📍</span> Riverwalk Cafe, Austin, TX
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Nov 01, 2026
+                        </div>
+                        <p class="desc-preview">Fine silver chain necklace with a circular tree-of-life engraved pendant.</p>
+                        <div class="badge-row">
+                            <span class="badge">jewelry</span>
+                            <span class="badge badge-finder">Found by Demo Member</span>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="item-card" data-static-item-id="7" tabindex="0" role="button" aria-label="View details for Ray-Ban Aviator Sunglasses in Case">
+                    <div class="item-card-image-wrap">
+                        <img src="/static/images/placeholder.svg" alt="Ray-Ban Aviator Sunglasses in Case" loading="lazy">
+                        <span class="item-status-overlay badge-status-returned">
+                            Returned
+                        </span>
+                    </div>
+                    <div class="item-card-content">
+                        <h3>Ray-Ban Aviator Sunglasses in Case</h3>
+                        <div class="meta-line">
+                            <span>📍</span> Santa Monica Pier, Los Angeles, CA
+                        </div>
+                        <div class="meta-line">
+                            <span>📅</span> Found Oct 31, 2026
+                        </div>
+                        <p class="desc-preview">Classic gold frame aviator sunglasses in a brown leather snap case.</p>
+                        <div class="badge-row">
+                            <span class="badge">other</span>
+                            <span class="badge badge-finder">Found by Demo Member</span>
+                        </div>
+                    </div>
+                </div>
+            
+        </div>
+    
+</div>
+
+    </main>
+
+    <!-- Global Item Detail Modal (Replaces mock popup) -->
+    <div id="itemModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Application Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/items">Search Items</a>
+                <a href="/items/report">Report Found</a>
+                <a href="/about">About &amp; Team</a>
+                <a href="/terms">Terms &amp; Disclaimer</a>
+                <a href="/privacy">Privacy Policy</a>
+            </div>
+            <p class="footer-disclaimer">
+                Back to You facilitates community coordination to return lost belongings. We do not guarantee ownership validity, condition, or authenticity of reported items. Always meet in safe, public locations.
+            </p>
+            <p class="footer-copy">
+                © Back to You | Global Lost &amp; Found Management System
+            </p>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="/static/js/app.js"></script>
+    
+    <script src="/static/js/static-preview.js"></script>
+</body>
+</html>
